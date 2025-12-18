@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|c:\\users\\sherw\\repos\\fahrtenbuch\\fahrt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|solutionrelative:fahrt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|c:\\users\\sherw\\repos\\fahrtenbuch\\mitarbeiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|solutionrelative:mitarbeiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|c:\\users\\sherw\\repos\\fahrtenbuch\\dienstwagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|solutionrelative:dienstwagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|c:\\users\\sherw\\repos\\fahrtenbuch\\dbbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|solutionrelative:dbbridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|c:\\users\\sherw\\repos\\fahrtenbuch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE143055-22ED-4373-9B53-E4D29878D303}|Fahrtenbuch.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Mitarbeiter.cs",
+              "DocumentMoniker": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Mitarbeiter.cs",
+              "RelativeDocumentMoniker": "Mitarbeiter.cs",
+              "ToolTip": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Mitarbeiter.cs",
+              "RelativeToolTip": "Mitarbeiter.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:06:05.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fahrt.cs",
+              "DocumentMoniker": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Fahrt.cs",
+              "RelativeDocumentMoniker": "Fahrt.cs",
+              "ToolTip": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Fahrt.cs",
+              "RelativeToolTip": "Fahrt.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAgwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:03:52.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dienstwagen.cs",
+              "DocumentMoniker": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Dienstwagen.cs",
+              "RelativeDocumentMoniker": "Dienstwagen.cs",
+              "ToolTip": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Dienstwagen.cs",
+              "RelativeToolTip": "Dienstwagen.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:02:46.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBBridge.cs",
+              "DocumentMoniker": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\DBBridge.cs",
+              "RelativeDocumentMoniker": "DBBridge.cs",
+              "ToolTip": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\DBBridge.cs",
+              "RelativeToolTip": "DBBridge.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwHQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:01:10.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sherw\\repos\\Fahrtenbuch\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:53:50.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
